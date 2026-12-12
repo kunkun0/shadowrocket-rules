@@ -29,7 +29,6 @@ DOMAIN-SUFFIX,httpdns.alicdn.com
 DOMAIN-SUFFIX,httpdns-api.aliyuncs.com
 DOMAIN-SUFFIX,httpdns-sc.aliyuncs.com
 DOMAIN-SUFFIX,resolvers-cn.httpdns.aliyuncs.com
-DOMAIN-SUFFIX,httpdns.bilivideo.com
 DOMAIN-SUFFIX,dns.jd.com
 DOMAIN-SUFFIX,aedns.weixin.qq.com
 DOMAIN-SUFFIX,dns.weixin.qq.com
@@ -193,10 +192,6 @@ DOMAIN-SUFFIX,ads-img-al.xhscdn.com
 DOMAIN-SUFFIX,ads-video-al.xhscdn.com
 DOMAIN-SUFFIX,ads-video-qc.xhscdn.com
 DOMAIN-SUFFIX,t-ads.xiaohongshu.com
-DOMAIN-SUFFIX,api.biliapi.com
-DOMAIN-SUFFIX,app.biliapi.com
-DOMAIN-SUFFIX,api.biliapi.net
-DOMAIN-SUFFIX,app.biliapi.net
 DOMAIN-SUFFIX,hzshudian.com
 DOMAIN-SUFFIX,analytics.tuhu.com
 DOMAIN-SUFFIX,ad.shihuo.cn
